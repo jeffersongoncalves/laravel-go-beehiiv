@@ -2,6 +2,10 @@
 
 # Laravel Go beehiiv
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-beehiiv?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-beehiiv/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-beehiiv/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-beehiiv/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-beehiiv?style=flat-square)](LICENSE.md)
+
 beehiiv API v2 client for [Laravel for Go](https://go.laravel.com): publications, subscriptions, posts, segments, automations and the referral program.
 
 Go port of [jeffersongoncalves/laravel-beehiiv](https://github.com/jeffersongoncalves/laravel-beehiiv). A refused call is a `*beehiiv.APIError` (the body's `message` or first error `title`, the status and the whole body); a missing required argument or publication id is a `*beehiiv.ArgumentError` and sends nothing.
